@@ -48,7 +48,7 @@ services:
   # isn't published, so only the app can reach it.
   updater:
     # An exact version (and its digest), since it can restart containers. Dependabot proposes updates.
-    image: nickfedor/watchtower:1.23.2@sha256:62fb91130ddb493f869cad7e198fa260dd16c5da293ed092cbd5d8781566f7a6
+    image: nickfedor/watchtower:1.27.0@sha256:76381e88c66cfd3b79ea0878b4728f47400273d07d001a0eba39d74c126fa4d0
     container_name: ${CONTAINER_NAME:-simple-budget}-updater
     restart: unless-stopped
     environment:
