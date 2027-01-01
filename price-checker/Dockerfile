@@ -1,7 +1,7 @@
 # Microsoft's Playwright image: Ubuntu with Chromium and what it needs, and a virtual screen (Xvfb),
 # so the browser runs with a window like a person's rather than headless. The playwright version in
 # package.json must match this image's. An exact version and its digest; Dependabot proposes updates.
-FROM mcr.microsoft.com/playwright:v1.64.1-noble@sha256:2f05f8a734509a7b3f26a912639488ee08f58a7b292d14d62271bcff9038768f
+FROM mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
 LABEL org.opencontainers.image.source="https://github.com/kirtangl/Simple-Budget" \
       org.opencontainers.image.description="Simple Budget price-checker: supermarket prices for the Shopping tab"
 
